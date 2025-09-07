@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movies</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      text-align: center;
+      max-width: 1000px;
+      width: 100%;
+    }
+
+    h1 {
+      margin-bottom: 30px;
+      color: #fff;
+    }
+
+    ol {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      border-radius: 15px;
+      border: 2px solid rgba(255,255,255,0.2);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin-bottom: 25px;
+      font-size: 1.2em;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    li:nth-child(1) {
+      background: linear-gradient(135deg, #1e3c72, #2a5298); 
+    }
+    li:nth-child(2) {
+      background: linear-gradient(135deg, #000000, #434343); 
+    }
+    li:nth-child(3) {
+      background: linear-gradient(135deg, #ff4e50, #f9d423); 
+    }
+    li:nth-child(4) {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); 
+    }
+    li:nth-child(5) {
+      background: linear-gradient(135deg, #e52d27, #b31217); 
+    }
+
+    .movie-content {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+
+    .movie-images {
+      flex: 1;
+    }
+
+    .movie-images img {
+      display: block;
+      margin-bottom: 10px;
+      max-width: 100%;
+      border-radius: 8px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .movie-images img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    }
+
+    .movie-review {
+      flex: 1;
+      font-size: 0.95em;
+      font-weight: normal;
+      color: #f0f0f0;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>My Top 5 SuperHero Movies</h1>
+    <ol>
+      <li>
+        Superman 2025
+        <div class="movie-content">
+          <div class="movie-images">
+            <img src="./Images/superman 1.jpg" alt="">
+            <img src="./Images/superman 2.jpg" alt="">
+          </div>
+          <div class="movie-review">
+            <p><strong>Review:</strong> Superman (2025) is a colorful, fun, and emotionally engaging reboot that reintroduces the Man of Steel with sincerity and style. It’s grounded in comic-book charm, boosted by strong performances, and anchored by the infectiously heroic presence of Krypto. <br> <br> It’s the kind of superhero movie that doesn’t overthink—prioritizes hope, humor, and heart over gloom and overload. While the finale feels a bit frantic and some themes feel undercooked, it’s an exciting and heartfelt launch into a new DC era. <br> <br> If you’re into reboots that balance quirkiness with heroism (and seriously love dogs in capes), this is one to catch.</p>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/Ox8ZLF6cGM0?si=5v75jS7AsX4G9K5L" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </li>
+
+      <li>
+        The Batman 2022
+        <div class="movie-content">
+          <div class="movie-images">
+            <img src="./Images/batman.jpg" alt="">
+            <img src="./Images/batman 2.jpg" alt="">
+          </div>
+          <div class="movie-review">
+            <p><strong>Review:</strong> The Batman (2022) is a visually stunning, immersive reinvention of the Dark Knight. It trades flashy action for a gritty detective thriller rooted in psychological depth and atmospheric storytelling. With standout performances—especially Pattinson’s haunting Batman—and a compelling mystery at its core, it offers a fresh, darker path for the character. At nearly three hours and relentlessly gloomy, it isn’t for everyone—but for fans of crime noir, mood, and cinematic craftsmanship, it’s a bleak masterpiece.</p>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/mqqft2x_Aa4?si=cijtOu1UEUWep2qM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </li>
+
+      <li>
+        Deadpool and Wolverine 2024
+        <div class="movie-content">
+          <div class="movie-images">
+            <img src="./Images/deadpool_and_wolverine.jpg" alt="">
+            <img src="./Images/deadpool_and_wolverine_2.jpg" alt="">
+          </div>
+          <div class="movie-review">
+            <p><strong>Review:</strong> Deadpool & Wolverine is a raunchy, self-aware superhero mash-up that brings together two iconic characters in a comedy-and-chaos-packed multiverse caper. Anchored by stellar performances, sharp wit, and unabashed fan service, it’s Marvel’s most audacious offering in years—though its plot complexity and sheer volume of jokes may test some viewers. <br> <br> If you’re into hyperviolent humor, fourth-wall antics, and epic character team-ups, dive in. If you're looking for streamlined storytelling, maybe prepare for sensory overload first.</p>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/73_1biulkYk?si=kIyVkp2ugzaXktBM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </li>
+
+      <li>
+        Avengers Endgame 2019
+        <div class="movie-content">
+          <div class="movie-images">
+            <img src="./Images/avengers_endgame_.jpg" alt="">
+            <img src="./Images/avengers_endgame_2.jpg" alt="">
+          </div>
+          <div class="movie-review">
+            <p><strong>Review:</strong> Serving as the conclusion to the Infinity Saga, Endgame picks up after the devastating events of Infinity War. The surviving Avengers devise a desperate plan to undo Thanos’ snap and restore the universe. <br> <br> Avengers: Endgame is an epic, emotional farewell that rewards long-time fans with payoff, spectacle, and heart. While not perfect in pacing or logic, its scale, stakes, and emotional resonance make it one of the most impactful superhero films ever made.</p>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/TcMBFSGVi1c?si=Rdaiw6UM1e5XrFHD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </li>
+
+      <li>
+        Spider-Man No Way Home 2021
+        <div class="movie-content">
+          <div class="movie-images">
+            <img src="./Images/spiderman_no_way_home_.jpg" alt="">
+            <img src="./Images/spiderman_no_way_home_2.jpg" alt="">
+          </div>
+          <div class="movie-review">
+            <p><strong>Review:</strong> Spider-Man: No Way Home is a multiverse-powered emotional homecoming—a film that blends heartfelt character moments with blockbuster spectacle. It excels in legacy, nostalgia, and heart, while delivering a powerful message about growth, responsibility, and sacrifice. Though ambitious and occasionally overstuffed, it remains one of the most memorable Spidey outings and a high point in the MCU..</p>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/iaD2f2O9wGk?si=yfcKrxzmzGNKN7l_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </li>
+    </ol>
+  </div>
+</body>
+</html>
